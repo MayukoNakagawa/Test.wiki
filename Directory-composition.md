@@ -52,7 +52,12 @@ Main directory
 |  |  ├ taxa-bar-plots.qzv
 |  |  ├ taxonomy.qza
 |  |  └ taxonomy.qzv
-|  └ 
+|  |
+|  └ Phylogenic_diversity
+|     ├ aligned-rep-seqs.qza
+|     ├ masked-aligned-rep-seqs.qza
+|     ├ unrooted-tree.qza
+|     └rooted-tree.qza
 |  
 ├ Scripts
 |  ├ 1-download_software_MAC_OS.sh
