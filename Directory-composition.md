@@ -1,8 +1,13 @@
 Main directory
+
 |
+
 ├ metadata
+
 |  └ meta_data.tsv
+
 |
+
 ├ Sample_reads
 |  ├ xxxx_Sx_L001_R1_001.fastq.gz
 |  ├ xxxx_Sx_L001_R2_001.fastq.gz
