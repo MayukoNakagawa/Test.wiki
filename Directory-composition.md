@@ -1,5 +1,5 @@
 
-'''
+```
 Main directory
 |
 ├ metadata
@@ -61,4 +61,4 @@ Main directory
 └ Software
    ├ bbmap
    └ fastqc
-'''
+```
