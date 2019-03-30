@@ -1,13 +1,10 @@
+
+'''
 Main directory
-
 |
-
 ├ metadata
-
 |  └ meta_data.tsv
-
 |
-
 ├ Sample_reads
 |  ├ xxxx_Sx_L001_R1_001.fastq.gz
 |  ├ xxxx_Sx_L001_R2_001.fastq.gz
@@ -61,6 +58,7 @@ Main directory
 |  ├ 1-download_software_MAC_OS.sh
 |  ├ 16S_qiime2_pipeline.sh
 |  
-├ Software
-|  ├ bbmap
-|  └ fastqc
+└ Software
+   ├ bbmap
+   └ fastqc
+'''
